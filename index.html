@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>讚美小松鼠 - 只要......，就......</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-container">
+        <div class="scene">
+            <div class="character-container">
+                <img id="squirrel-img" src="squirrel_sad.png" alt="Sad Squirrel">
+                <div id="speech-bubble" class="speech-bubble hidden">
+                    <p id="speech-text">謝謝你！</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="ui-panel">
+            <div class="header">
+                <h1>讚美小松鼠</h1>
+                <p>小灰因為尾巴被嘲笑而很傷心，請選出正確的句子來讚美牠的尾巴！</p>
+                <div class="score-board">
+                    開心指數: <span id="score">0</span>/4
+                </div>
+            </div>
+            
+            <div class="options-container" id="options-container">
+                <!-- Options will be injected here by JS -->
+            </div>
+        </div>
+
+        <div id="win-overlay" class="overlay hidden">
+            <div class="win-card">
+                <h2>恭喜你！</h2>
+                <p>小灰現在非常開心，因為你發現了牠尾巴的厲害之處！</p>
+                <button onclick="location.reload()">再玩一次</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
